@@ -1,0 +1,29 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.bg-dark-blue {
+  background-color: #0b1c3d;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #0b1c3d;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #142f6f;
+}
+
+.btn-lg {
+  font-size: 1.2rem;
+  border-radius: 30px;
+}
